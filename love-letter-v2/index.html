@@ -1,0 +1,124 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>رسالة من عباد</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--w:#8b1e2e;--g:#c5a059;--l:#f5efe6;--c:#fff9f0;--d:#49352d;--p:#e8c5c5}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--l) repeating-linear-gradient(45deg,#0000 0 3px,#49352d08 3px 4px);color:var(--d);font-family:Tajawal,sans-serif;min-height:100vh;overflow-x:hidden;text-align:center}
+.page{display:none;min-height:100vh;padding:40px 20px 150px;flex-direction:column;align-items:center;justify-content:center;gap:22px}
+.page.on{display:flex;animation:in 1s ease both}
+@keyframes in{from{opacity:0;transform:translateY(24px);filter:blur(6px)}}
+h1,h2{font-family:'Aref Ruqaa',Amiri,serif;color:var(--w);font-size:2.2rem;font-weight:400}
+.card{background:var(--c);max-width:560px;width:100%;padding:32px 24px;border:1px solid var(--g);outline:1px solid var(--g);outline-offset:-8px;box-shadow:0 22px 45px #49352d2e;font:1.2rem/2.2 Amiri,serif}
+.card p{margin-bottom:14px}.love{background:#f8e6e4}
+button{font:700 1.05rem Tajawal,sans-serif;cursor:pointer;border:0;border-radius:40px;transition:transform .25s cubic-bezier(.3,2,.5,1)}
+button:active{transform:scale(1.08,.9)}
+.btn{background:var(--w);color:var(--c);padding:14px 38px;box-shadow:0 8px 20px #8b1e2e55;position:relative;overflow:hidden;touch-action:manipulation;user-select:none}
+.btn i{position:absolute;inset:0 0 0 auto;width:0;background:#c5a05999}.btn span{position:relative}
+.btn.hold i{width:100%;transition:width 1.2s linear}
+.env{width:min(86vw,360px);height:230px;position:relative;perspective:900px;filter:drop-shadow(0 20px 20px #49352d44)}
+.env div{position:absolute;inset:0}
+.back{background:#e9dcc3}
+.paper{inset:14px 18px!important;background:var(--c);transition:transform 1s .6s;font:1.5rem 'Aref Ruqaa';color:var(--w);padding-top:25px}
+.front{background:#f3e8d3;clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%);z-index:2}
+.flap{background:#eadcbf;clip-path:polygon(0 0,100% 0,50% 58%);transform-origin:top;transition:transform .8s,z-index 0s .4s;z-index:3}
+.env .seal{inset:56% auto auto 50%;width:66px;height:66px;margin:-33px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#b33a4b,var(--w) 65%);color:var(--p);font-size:30px;line-height:66px;z-index:4;transition:.5s}
+.open .flap{transform:rotateX(180deg);z-index:0}.open .paper{transform:translateY(-105px)}.open .seal{opacity:0;transform:scale(1.8) rotate(30deg)}
+.photoenv{position:relative;width:min(78vw,320px);margin-top:10px}
+.pol{background:var(--c);padding:10px 10px 14px;box-shadow:0 18px 35px #0004;position:relative;z-index:1;animation:none;font:1.15rem 'Aref Ruqaa'}
+.pol img{display:block;width:100%;height:auto}
+.pocket{position:absolute;bottom:-20px;inset-inline:-14px;height:170px;background:#eadcbf;clip-path:polygon(0 0,50% 40%,100% 0,100% 100%,0 100%);z-index:2;pointer-events:none}
+.on .pol{animation:out 3s .5s cubic-bezier(.3,.8,.3,1) both}
+.on .pocket{animation:drop 1s 3.2s forwards}
+@keyframes out{0%{transform:translateY(75%) scale(.75);clip-path:inset(0 0 60% 0)}60%{transform:translateY(-6%) scale(.92);clip-path:inset(0)}100%{transform:rotate(-2.5deg);clip-path:inset(-60px)}}
+@keyframes drop{to{opacity:0;transform:translateY(70px)}}
+.date{font:700 2.4rem Amiri;color:var(--w);direction:ltr}
+.count{display:flex;gap:10px;direction:rtl}.count div{background:var(--c);border:1px solid var(--g);border-radius:12px;width:76px;padding:12px 0}.count b{display:block;font:700 2rem Amiri;color:var(--w)}
+.compass{width:min(84vw,340px);aspect-ratio:1;border-radius:50%;background:var(--c);border:3px double var(--g);box-shadow:0 0 0 12px var(--l),0 0 0 13px var(--g),0 20px 40px #0003;display:flex;flex-direction:column;justify-content:center;padding:34px;font:1.35rem/1.9 Amiri}
+.beat{font-size:3rem;color:var(--w);animation:beat 1.4s infinite}@keyframes beat{15%{transform:scale(1.2)}}
+.heart{background:none;width:220px}.heart svg{width:100%}
+#liq{transition:transform .7s cubic-bezier(.3,1.5,.5,1)}
+#wave{animation:wv 2s linear infinite}@keyframes wv{to{transform:translateX(-50px)}}
+.rose{position:fixed;width:110px;pointer-events:none;z-index:5;transition:transform 1.1s cubic-bezier(.3,1.2,.5,1),opacity .8s;opacity:0}
+.rose.in{opacity:.9;transform:none!important}
+.petal{position:fixed;top:-20px;width:12px;height:16px;border-radius:80% 0;background:var(--p);pointer-events:none;animation:fall linear infinite;z-index:6}
+@keyframes fall{to{transform:translate(60px,110vh) rotate(420deg)}}
+#bar{position:fixed;bottom:calc(10px + env(safe-area-inset-bottom));inset-inline:10px;max-width:520px;margin:auto;background:#fff9f0d9;backdrop-filter:blur(12px);border:1px solid var(--g);border-radius:20px;padding:8px 10px;display:flex;align-items:center;gap:10px;z-index:10;transform:translateY(160%);transition:.7s;box-shadow:0 8px 25px #0003}
+#bar.show{transform:none}
+#yt{width:80px;height:45px;border-radius:8px}
+.info{flex:1;font-size:.85rem;text-align:start}.track{height:4px;background:var(--p);border-radius:4px;margin-top:5px}#prog{height:100%;width:0;background:var(--w)}
+.wave{display:flex;gap:3px;align-items:center;height:24px}.wave i{width:3px;height:6px;background:var(--g)}
+.playing .wave i{animation:eq .8s ease-in-out infinite alternate}.wave i:nth-child(2){animation-delay:.3s!important}.wave i:nth-child(3){animation-delay:.55s!important}@keyframes eq{to{height:22px}}
+#pp{width:44px;height:44px;background:var(--w);color:#fff;flex:none}
+@media(max-width:600px){.rose{width:70px}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important}.petal{display:none}}
+
+body{background:radial-gradient(circle at 75% 15%,#fffaf0,#0000 60%),#eee2d0 repeating-linear-gradient(90deg,#0000 0 3px,#8a6a4a0a 3px 4px)}
+.page{padding:110px 26px 170px}
+.card{background:#fbf5ea;border:0;outline:0;border-radius:4px;text-align:start;box-shadow:0 18px 40px #49352d40}
+.env{height:240px}.back{background:#f1e8d8}.front{background:linear-gradient(#fbf6ec,#f1e7d5)}.flap{background:linear-gradient(#f3eadb,#e9ddc7)}
+.seal{border-radius:47% 53% 50% 50%/52% 46% 54% 48%;box-shadow:0 4px 8px #0005,inset 0 0 0 6px #7a1726}
+.rose{width:min(100vw,620px);left:50%;margin-left:max(-50vw,-310px);z-index:0}.page{position:relative;z-index:1}
+.top{top:-20px;transform:translateY(-110%)}.bot{bottom:-20px;transform:translateY(110%)}
+#mute{position:fixed;top:calc(14px + env(safe-area-inset-top));left:14px;width:44px;height:44px;border-radius:50%;background:#fff9f0e6;z-index:12;font-size:18px}
+#nav{position:fixed;bottom:calc(14px + env(safe-area-inset-bottom));left:12px;right:12px;max-width:520px;margin:auto;background:#fbf5eaf2;border-radius:40px;padding:8px;display:flex;align-items:center;gap:10px;box-shadow:0 10px 28px #0003;z-index:12}
+#nav[hidden]{display:none}#nav .mid{flex:1;font:1.1rem Amiri;text-align:start}#dots{color:var(--g);font-size:.6rem;letter-spacing:3px}#dots b{color:var(--w)}
+#prev{width:46px;height:46px;border-radius:50%;background:var(--c);border:1px solid var(--p)}#nx{background:var(--w);color:#fff;padding:12px 24px}#nx:disabled{opacity:.4}
+.slip{background:var(--c);padding:10px 18px;font:1.2rem Amiri;transform:rotate(-2deg);box-shadow:0 6px 14px #0002}
+.seed{transition:transform 1.8s ease-out,opacity 1.8s}
+</style></head><body>
+
+<section class="page on">
+<h1>رسالة إليكِ من عباد</h1>
+<div class="env" id="env"><div class="back"></div><div class="paper">بكل الحب</div><div class="front"></div><div class="flap"></div><div class="seal">♥</div></div>
+<p style="font:1.4rem Amiri">إلى من أحب.. دعاء</p>
+<button class="btn" id="open"><i></i><span>افتحي رسالتي</span></button>
+<small>اضغطي مطوّلاً ثم ارفعي إصبعكِ، أو انقري</small>
+</section>
+
+<section class="page" data-t="رسالتي إليكِ"><h2>رسالتي إليكِ</h2><div class="card"><p>دمتِ لي شيئًا جميلاً لا ينتهي ولا يغيب، رفيقة دربي وشريكة حياتي.</p><p>لم أكن أظن يومًا أن الكلمات قد تضيق أمام شعور، حتى جئتِ أنتِ؛ فصرتِ المعنى الذي يختصر كل الأشياء الجميلة في هذه الدنيا.</p><p>وجودكِ بجانبي ليس مجرد تفصيل في يومي، بل هو الطمأنينة التي أعود إليها مهما اشتدّ تعب الحياة، والضحكة التي تُصلح ما أفسدته الأيام.</p><p>أحب أن تكوني في تفاصيل أيامي، في أحاديثي الصغيرة، وفي أحلامي التي أخبئها للغد. أحب أن أشارككِ اللحظات العادية قبل الاستثنائية، وأن تكوني أول من يخطر ببالي حين يحدث شيء جميل.</p><p>لا أريد من الحياة أكثر من قلبٍ أطمئن إليه، ويدٍ أجدها بقربي، وروحٍ تشبهكِ في دفئها وحنانها.</p><p>دمتِ لقلبي نبضاً لا يهدأ، ودمتِ لي كل الأمل.</p><p>بكل الحب، عباد</p></div></section>
+<section class="page" data-t="ما أحبّه فيكِ"><h2>ما أحبّه فيكِ</h2><div class="card love"><p>أحبكِ كلكِ، ليس لأنكِ كاملة بلا أخطاء، بل لأنني أحبكِ بكل ما أنتِ عليه.</p><p>أحب تفاصيلكِ الصغيرة قبل الكبيرة، أحب هدوءكِ وعفويتكِ، وأحب حضوركِ الذي يستطيع أن يغيّر مزاج يومي كله دون أن يشعر.</p><p>أحب صفاتكِ الجميلة، وحتى تلك الأشياء التي قد تنظرين إليها على أنها عيوب، أراها أنا جزءاً منكِ، وجزءاً من الشخصية التي تعلّق بها قلبي.</p><p>لا أبحث فيكِ عن إنسانة بلا عيوب، ولا أريد منكِ أن تكوني شخصاً آخر حتى أحبكِ أكثر. أنا أحبكِ كما أنتِ، بتفاصيلكِ واختلافاتكِ، بأيامكِ الجميلة وأيامكِ الصعبة، بضحكتكِ وهدوئكِ وحتى لحظات صمتكِ.</p><p>أحب قلبكِ، وطريقتكِ في الكلام، وتلك التفاصيل التي ربما لا تنتبهين إليها، لكنها تعني لي الكثير.</p><p>أريدكِ أن تعرفي دائماً أنني لا أحب نسخة مثالية أتخيلها عنكِ، بل أحبكِ أنتِ الحقيقية، بكل ما فيكِ.</p><p>أنتِ في عيني جميلة كما أنتِ، وقريبة إلى قلبي كما لا يستطيع وصف ذلك أي كلام.</p><p><b>كلّكِ أنتِ.. وكلّكِ أحب.</b></p></div></section>
+<section class="page" data-t="حكايتنا"><h2>حكايتنا</h2><div class="date">26 . 12 . 2026</div><p>هنا بدأت أجمل حكاية.</p><div class="card">🌹<p>بدأت حكايتنا منذ فترة قصيرة، لكنها كانت من أجمل المصادفات التي يمكن أن يهبني إياها القدر.</p><p>لم أكن أعلم أن لقاءً واحداً قد يترك في القلب كل هذا الأثر، ولا أن يوماً واحداً يمكن أن يصبح ذكرى أحب العودة إليها في كل مرة.</p><p>كان يوم السبت، 26/12/2026، ومن أجمل الأيام التي عشتها في عمري، لأنه كان اليوم الذي شعرت فيه بقربكِ بطريقة مختلفة.</p><p>ومن بعد ذلك اليوم عرفت أن العمر قبل لقائكِ كان يمضي دون وجهة واضحة، أما بعده فقد أصبحتِ أنتِ وجهتي وجاهي، والسبب الذي يجعلني أنتظر الغد بشوق.</p><p>قد تكون حكايتنا ما زالت في بدايتها، لكنني أتمنى أن تكون بدايتها لفصول كثيرة، مليئة بالحب والضحكات والذكريات الجميلة.</p>♥</div></section>
+<section class="page" data-t="صورنا"><h2>صورنا</h2><div class="photoenv"><figure class="pol"><img src="photo.jpg" alt="صورتنا معاً"><figcaption>أجمل صورة في عمري.. أنتِ وأنا</figcaption></figure><div class="pocket"></div></div></section>
+<section class="page" data-t="أحلامنا"><h2>أحلامنا</h2><p id="dn">انفخي لتظهر أحلامنا</p><div class="slip" id="slip">…</div><svg id="dand" viewBox="-100 -100 200 240" width="230"><path d="M0 0Q12 70-4 140" stroke="#7d8c6a" stroke-width="3" fill="none"/><g id="seeds"></g><circle r="7" fill="#8a9168"/></svg><button class="btn" id="blow">انفخي الحلم التالي</button></section>
+<section class="page" data-t="تاريخنا"><h2>تاريخنا</h2><p style="font:1.3rem Amiri">السبت 26 ديسمبر 2026</p><div class="count">
+<div><b id="c0">0</b>يوم</div><div><b id="c1">0</b>ساعة</div><div><b id="c2">0</b>دقيقة</div><div><b id="c3">0</b>ثانية</div></div>
+<p>تاريخ مميز لا يُنسى.. بداية أجمل فصل في عمري</p></section>
+<section class="page" data-t="أماكننا"><h2>أماكننا</h2><div class="compass"><div class="beat">♥</div><p>أماكننا؟<br><b>ليس لنا مكان على الخريطة.. مكانكِ وسط قلبي.</b></p></div></section>
+<section class="page" data-t="أغنيتنا"><h2>أغنيتنا</h2><div class="card">عايض – لماح<br>أغنية ترافق كل صفحة من حكايتنا.<div class="wave" style="justify-content:center"><i></i><i></i><i></i><i></i><i></i></div></div></section>
+<section class="page" data-t="قلبي"><h2>املئي قلبي</h2><button class="heart" id="heart" aria-label="املئي القلب"><svg viewBox="0 0 100 90"><defs><clipPath id="h"><path id="hp" d="M50 86C20 64 4 46 4 27C4 13 15 3 28 3c10 0 18 6 22 14C54 9 62 3 72 3c13 0 24 10 24 24c0 19-16 37-46 59z"/></clipPath></defs><use href="#hp" fill="#fff9f0"/><g clip-path="url(#h)"><g id="liq" style="transform:translateY(95px)"><path id="wave" fill="#8b1e2e" d="M0 5q12.5-8 25 0t25 0t25 0t25 0t25 0t25 0V110H0z"/></g></g><use href="#hp" fill="none" stroke="#c5a059" stroke-width="2"/></svg></button><p id="msg">اضغطي على القلب</p></section>
+<section class="page" data-t="الرسالة الأخيرة"><h2>وفي النهاية</h2><div class="card"><p>إن وصلتِ إلى هنا، فاعلمي أن كل صفحة مررتِ بها كانت محاولة صغيرة لأقول لكِ ما في قلبي.</p><p>حكايتنا ما زالت في أولها، وأجمل ما فيها أنني سأكتب بقية فصولها معكِ.</p><p>ابقي قريبة، فقلبي يطمئن بكِ.</p><p>عباد ♥</p></div><button class="btn" id="again">من البداية</button></section>
+
+<button id="mute" aria-label="تشغيل أو إيقاف الأغنية">🔇</button>
+<nav id="nav" hidden><button id="prev" aria-label="السابق">→</button><div class="mid"><span id="title"></span><div id="dots"></div></div><button id="nx">التالي ←</button></nav>
+<audio id="song" src="song.mp3" preload="auto" loop></audio>
+<script>
+const $=s=>document.querySelector(s),pages=[...document.querySelectorAll('.page')],song=$('#song');
+let cur=0,fill=0,busy=false,dream=0;
+song.onplay=song.onpause=()=>{$('#mute').textContent=song.paused?'🔇':'🔊';document.body.classList.toggle('playing',!song.paused)};
+const play=()=>song.play().catch(()=>{});
+$('#mute').onclick=()=>song.paused?play():song.pause();
+const R=Math.random;
+function flower(x,y,r,a,b){let s=`<g transform="translate(${x} ${y})">`;[1,.76,.52,.3].forEach((k,i)=>{for(let j=0;j<7;j++)s+=`<ellipse rx="${r*k*.55}" ry="${r*k*.48}" cy="${-r*k*.5}" transform="rotate(${j*51+i*27})" fill="${i%2?b:a}" stroke="#7a3b3b30"/>`});return s+`<circle r="${r*.14}" fill="${b}"/></g>`}
+function bouquet(){let s='';for(let i=0;i<110;i++){const x=R()*600,y=R()*(x<170||x>430?150:55);s+=`<ellipse cx="${x}" cy="${y}" rx="15" ry="6" transform="rotate(${R()*180} ${x} ${y})" fill="${['#7d8c6a','#97a283','#66755a'][i%3]}"/>`}
+[[45,35,58,'#e8c5c5','#d99c9e'],[130,18,44,'#fff6ea','#f0dcc0'],[20,110,34,'#8b1e2e','#a83548'],[555,40,60,'#f2d3cc','#e3aaa6'],[470,12,40,'#8b1e2e','#a83548'],[585,125,36,'#fff6ea','#f0dcc0'],[275,0,30,'#fff6ea','#f3e3c8']].forEach(f=>s+=flower(...f));
+for(let i=0;i<40;i++)s+=flower(R()*600,R()*80,6,'#fffdf6','#f6ecd2');
+for(let i=0;i<16;i++)s+=`<circle cx="${110+i*11}" cy="${90+Math.sin(i/3)*22}" r="5" fill="#fffaf2" stroke="#d8c7ae"/>`;
+return `<svg viewBox="0 0 600 200" width="100%" style="display:block;overflow:visible;filter:drop-shadow(0 8px 6px #0003)">${s}</svg>`}
+const roses=['top','bot'].map(c=>{const d=document.createElement('div');d.className='rose '+c;d.innerHTML=bouquet();if(c==='bot')d.firstChild.style.transform='scaleY(-1)';document.body.append(d);return d});
+const bloom=v=>roses.forEach(r=>r.classList.toggle('in',v));
+setTimeout(()=>bloom(true),200);
+for(let i=0;i<12;i++){const p=document.createElement('div');p.className='petal';p.style.cssText=`left:${R()*100}vw;animation-duration:${12+R()*14}s;animation-delay:-${R()*20}s`;document.body.append(p)}
+function nav(){const t=pages[cur].dataset.t;$('#nav').hidden=!cur;$('#title').textContent=t||'';$('#dots').innerHTML=pages.slice(1).map((_,i)=>i+1===cur?'<b>◆</b>':'◇').join('');$('#nx').style.visibility=cur===pages.length-1?'hidden':'';$('#nx').disabled=!!pages[cur].querySelector('#heart')&&fill<4}
+function go(n){busy=true;bloom(false);setTimeout(()=>{pages[cur].classList.remove('on');cur=n;pages[n].classList.add('on');scrollTo(0,0);bloom(true);nav();busy=false},800)}
+$('#nx').onclick=()=>{if(!busy)go(cur+1)};$('#prev').onclick=()=>{if(!busy)go(cur-1)};
+const o=$('#open');
+o.onpointerdown=()=>o.classList.add('hold');o.onpointercancel=()=>o.classList.remove('hold');o.oncontextmenu=e=>e.preventDefault();
+o.onclick=()=>{if(busy)return;busy=true;o.classList.add('hold');song.currentTime=28;play();$('#env').classList.add('open');setTimeout(()=>go(1),1800)};
+$('#seeds').innerHTML=Array.from({length:42},(_,i)=>{const a=i*2.4,r=30+(i%3)*22,x=Math.cos(a)*r,y=Math.sin(a)*r;return `<g class="seed"><path d="M0 0L${x} ${y}" stroke="#b9a98f"/><circle cx="${x}" cy="${y}" r="7" fill="#fff" stroke="#c9b89c" stroke-dasharray="2 2"/></g>`}).join('');
+const D=['بيت صغير دافئ يجمعنا','رحلة أولى نتذكرها طويلاً','صباحات كثيرة تبدأ بضحكتكِ','أن نكبر معاً ونبقى كما نحن'];
+$('#blow').onclick=()=>{$('#slip').textContent=D[dream%4];$('#dn').textContent=`الحلم ${dream%4+1} من 4`;dream++;const s=[...document.querySelectorAll('.seed')];s.forEach((g,i)=>{if(i%4===0){g.style.transform=`translate(${-60-R()*80}px,${-60-R()*80}px)`;g.style.opacity=0}});s.forEach((g,i)=>{if(i%4===0)setTimeout(()=>{g.style.transform='';g.style.opacity=1},2200)})};
+$('#heart').onclick=()=>{fill=Math.min(fill+1,4);$('#liq').style.transform=`translateY(${95-fill*25}px)`;$('#msg').textContent=fill<4?'اضغطي أكثر…':'كل نبضة في قلبي لكِ.';nav()};
+$('#again').onclick=()=>location.reload();
+function tick(){const s=Math.max(0,Math.floor((Date.now()-new Date(2026,11,26))/1000));[s/86400,s/3600%24,s/60%60,s%60].forEach((v,i)=>$('#c'+i).textContent=Math.floor(v))}
+tick();setInterval(tick,1000);
+</script></body></html>
