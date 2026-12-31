@@ -70,7 +70,7 @@ body{background:radial-gradient(circle at 75% 15%,#fffaf0,#0000 60%),#eee2d0 rep
 <section class="page on">
 <h1>رسالة إليكِ من عباد</h1>
 <div class="env" id="env"><div class="back"></div><div class="paper">بكل الحب</div><div class="front"></div><div class="flap"></div><div class="seal">♥</div></div>
-<p style="font:1.4rem Amiri">إلى من أحب.. دعاء</p>
+<p style="font:1.4rem Amiri">إلى من أحب.. دعائي ❤️</p>
 <button class="btn" id="open"><i></i><span>افتحي رسالتي</span></button>
 <small>اضغطي مطوّلاً ثم ارفعي إصبعكِ، أو انقري</small>
 </section>
@@ -115,7 +115,7 @@ const o=$('#open');
 o.onpointerdown=()=>o.classList.add('hold');o.onpointercancel=()=>o.classList.remove('hold');o.oncontextmenu=e=>e.preventDefault();
 o.onclick=()=>{if(busy)return;busy=true;o.classList.add('hold');song.currentTime=28;play();$('#env').classList.add('open');setTimeout(()=>go(1),1800)};
 $('#seeds').innerHTML=Array.from({length:42},(_,i)=>{const a=i*2.4,r=30+(i%3)*22,x=Math.cos(a)*r,y=Math.sin(a)*r;return `<g class="seed"><path d="M0 0L${x} ${y}" stroke="#b9a98f"/><circle cx="${x}" cy="${y}" r="7" fill="#fff" stroke="#c9b89c" stroke-dasharray="2 2"/></g>`}).join('');
-const D=['بيت صغير دافئ يجمعنا','رحلة أولى نتذكرها طويلاً','صباحات كثيرة تبدأ بضحكتكِ','أن نكبر معاً ونبقى كما نحن'];
+const D=['اكلللتتتتتوووكوكككك ياكل عمري انتي وحياتي','رحلة أولى نتذكرها طويلاً','صباحات كثيرة تبدأ بضحكتكِ','أن نكبر معاً ونبقى كما نحن'];
 $('#blow').onclick=()=>{$('#slip').textContent=D[dream%4];$('#dn').textContent=`الحلم ${dream%4+1} من 4`;dream++;const s=[...document.querySelectorAll('.seed')];s.forEach((g,i)=>{if(i%4===0){g.style.transform=`translate(${-60-R()*80}px,${-60-R()*80}px)`;g.style.opacity=0}});s.forEach((g,i)=>{if(i%4===0)setTimeout(()=>{g.style.transform='';g.style.opacity=1},2200)})};
 $('#heart').onclick=()=>{fill=Math.min(fill+1,4);$('#liq').style.transform=`translateY(${95-fill*25}px)`;$('#msg').textContent=fill<4?'اضغطي أكثر…':'كل نبضة في قلبي لكِ.';nav()};
 $('#again').onclick=()=>location.reload();
